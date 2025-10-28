@@ -1,9 +1,0 @@
-# este arquivo é usado pelo elastic beanstalk para entender como rodar o contêiner corretamente.
-version: '3.8'
-
-services:
-  app:
-
-    build: .
-    ports:
-      - "8080:8080"
